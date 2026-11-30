@@ -137,12 +137,18 @@ lista_especial = [1, 2, ['a', 'b', 'c'], True]
 # Algunos métodos comunes para las listas son:
 listaSeries = ['One piece', 'Given', 'Slam Dunk', 'Chavo del 8', 'The Bigbang Theory', 'The Simpsons', 'Soy Luna']
 # list.append(valor): añade un valor al final de la lista.
-print(listaSeries.append('Pokemon'))
+listaSeries.append('Pokemon')
+print(listaSeries)
 # list.pop(índice): elimina un valor en la posición dada. Si no se pasa ningún parámetro, se eliminará el último valor en la lista.
-print(listaSeries.pop(2))
+listaSeries.pop(2)
+ultimaSeries = listaSeries.pop()
+print(ultimaSeries)
+print(listaSeries)
 # list.index(valor): devuelve el índice (posición) del valor dado si existe en la lista y genera un error si no existe.
-print(listaSeries.index('Given'))
+print('El índice de Given es:' , listaSeries.index('Given'))
 # list.reverse(): invierte el orden de los elementos, en su lugar.*
-print(listaSeries.reverse())
+listaSeries.reverse()
+print(listaSeries)
 # list.sort(): ordena los elementos de menor a mayor, o alfabéticamente para cadenas.
-print(listaSeries.sort())
+listaSeries.sort()
+print(listaSeries)
