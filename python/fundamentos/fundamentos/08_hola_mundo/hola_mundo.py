@@ -6,7 +6,7 @@
 #    aparezca en pantalla la frase "Hola, mundo".
 #    Ejemplo de uso: print("Mensaje")
 # ---------------------------------------------------------------
-print('Hola, mundo')
+# print('Hola, mundo')
 
 
 
@@ -15,16 +15,16 @@ print('Hola, mundo')
 #    a) Concatenación usando comas
 #    b) Concatenación usando +
 # ---------------------------------------------------------------
-nombre = "Valeria"
-saludo = "Hola,"
+# nombre = "Valeria"
+# saludo = "Hola,"
 
 
 # a) Usando comas
-print(saludo, nombre)
+# print(saludo, nombre)
 
 
 # b) Usando +
-print(saludo + " " + nombre)
+# print(saludo + " " + nombre)
 
 
 
@@ -37,12 +37,12 @@ numero = 156
 
 
 # a) Usando comas
-print('Hola', numero, "!")
+# print('Hola', numero, "!")
 
 
 # b) Usando +
 # print('hola' + " " + numero + "!")
-print('hola' + " " + str(numero) + "!")
+# print('hola' + " " + str(numero) + "!")
 
 
 
@@ -55,11 +55,11 @@ comida2 = "hamburguesas"
 
 
 # a) Con .format()
-print('Me encanta comer {} y {}'.format(comida1, comida2))
+# print('Me encanta comer {} y {}'.format(comida1, comida2))
 
 
 # b) Con f-string
-print(f'Me encanta comer {comida1} y {comida2}')
+# print(f'Me encanta comer {comida1} y {comida2}')
 
 
 
@@ -67,4 +67,21 @@ print(f'Me encanta comer {comida1} y {comida2}')
 # Desafío bonus: Usa al menos un método de cadena adicional.
 # Ejemplo: .upper(), .lower(), .replace(), etc.
 # ---------------------------------------------------------------
-print(f'Me encanta comer {comida2.upper()} con {nombre.lower()}')
+# print(f'Me encanta comer {comida2.upper()} con {nombre.lower()}')
+
+# Desafío extra: 
+# Crear una lista con las letras separadas de la palabra 
+# "Parangaricutirimicuaro". 
+# Crear 4 variables con palabras ultilizando las letras 
+# de esta lista. (Utilizando posiciones). 
+# Uniendolas en una frase final
+
+listaPalabra = ["P", "a", "r", "a", "n", "g", "a", "r", "i", "c", "u", "t", "i", "r", "i", "m", "i", "c", "u", "a", "r", "o"]
+
+acuario = listaPalabra[1] + listaPalabra[9] + listaPalabra[10] + listaPalabra[3] + listaPalabra[7] + listaPalabra[8] + listaPalabra[21]
+print(acuario)
+agua = listaPalabra[1] + listaPalabra[5] + listaPalabra[10] + listaPalabra[3]
+print(agua)
+paraguas = listaPalabra[0] + listaPalabra[1] + listaPalabra[2] + listaPalabra[3] + listaPalabra[5] + listaPalabra[10] +listaPalabra[6]
+print(paraguas)
+# palabraDeLista4 =
