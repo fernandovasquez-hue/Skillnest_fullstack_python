@@ -82,6 +82,7 @@ acuario = listaPalabra[1] + listaPalabra[9] + listaPalabra[10] + listaPalabra[3]
 print(acuario)
 agua = listaPalabra[1] + listaPalabra[5] + listaPalabra[10] + listaPalabra[3]
 print(agua)
-paraguas = listaPalabra[0] + listaPalabra[1] + listaPalabra[2] + listaPalabra[3] + listaPalabra[5] + listaPalabra[10] +listaPalabra[6]
-print(paraguas)
-# palabraDeLista4 =
+panama = listaPalabra[0] + listaPalabra[1] + listaPalabra[4] + listaPalabra[3] + listaPalabra[15] + listaPalabra[6]
+print(panama)
+gato = listaPalabra[5] + listaPalabra[1] + listaPalabra[11] + listaPalabra[21]
+print(gato)
